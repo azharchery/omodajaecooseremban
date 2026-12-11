@@ -1,0 +1,17 @@
+Letak gambar dalam folder ini dengan nama fail TEPAT seperti di bawah.
+Selagi gambar belum ada, laman tunjuk kotak gelap dengan nama model.
+
+HERO (gambar besar atas, landskap, ~1920x1080)
+  hero.jpg
+
+GAMBAR KERETA (latar telus/gelap, landskap 16:9, PNG atau tukar nama dalam js/data.js)
+  jaecoo-j5.png
+  jaecoo-j5-ev.png
+  jaecoo-j7.png
+  jaecoo-j7-phev.png
+  jaecoo-j8.png
+  omoda-c7.png
+  omoda-c9.png
+  omoda-c9-phev.png
+
+Guna gambar dari media kit dealer / gambar sendiri.

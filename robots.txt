@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omodajaecooseremban.com.my/sitemap.xml
