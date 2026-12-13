@@ -9,7 +9,7 @@
    ===================================================================== */
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..");
-const SITE = "https://jaecooseremban.com.my/";
+const SITE = "https://omodajaecooseremban.com.my/";
 const VALID_UNTIL = "2026-12-31";               // priceValidUntil for every offer
 
 const code = fs.readFileSync(path.join(ROOT, "js/data.js"), "utf8");
