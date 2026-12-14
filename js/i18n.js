@@ -224,6 +224,7 @@ const MS = {
 
   /* page title */
   "OMODA JAECOO Malaysia – Prices, Promotions & Test Drive": "OMODA JAECOO Malaysia – Harga, Promosi & Pandu Uji",
+  "OMODA JAECOO Prices & Test Drive in Malaysia | Latest Promotions": "Harga & Pandu Uji OMODA JAECOO di Malaysia | Promosi Terkini",
 };
 /* text built by the page code */
 const MS_PATTERNS = [
